@@ -1,0 +1,21 @@
+# Python bytecode (noise)
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data and large files (The "Big Datasets" you mentioned)
+/data/
+*.csv
+*.zip
+*.json
+
+# Environment files (Security)
+.env
+venv/
+env/
+
+# Mac/Windows system junk
+.DS_Store
+Thumbs.db
